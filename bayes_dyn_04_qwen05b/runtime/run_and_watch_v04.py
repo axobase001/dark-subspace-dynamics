@@ -22,8 +22,8 @@ import zipfile
 from datetime import datetime, timezone
 from typing import Any
 
-ROOT = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_04")
-SCRATCH = pathlib.Path(r"C:\Users\User\.gemini\antigravity\brain\7acb0e9b-b241-4215-bf97-54b7f1e0d278\scratch")
+ROOT = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_04'))
+SCRATCH = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/brain/7acb0e9b-b241-4215-bf97-54b7f1e0d278/scratch'))
 SESSION = "bayes-dyn-04"
 
 

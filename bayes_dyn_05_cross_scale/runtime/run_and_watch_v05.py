@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRATCH = Path(r"C:\Users\User\.gemini\antigravity\brain\7acb0e9b-b241-4215-bf97-54b7f1e0d278\scratch")
+SCRATCH = Path(__import__("os").path.expanduser('~/.gemini/antigravity/brain/7acb0e9b-b241-4215-bf97-54b7f1e0d278/scratch'))
 
 
 def utc_now() -> str:

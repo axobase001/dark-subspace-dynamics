@@ -37,12 +37,12 @@ from src.full_operator_map import (
 )
 from src.probe_bank_v04 import generate_fixed_38x38_bank
 
-PATH_025_RAW = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\bayes_dyn_02_5\results\raw_transport.npz")
-PATH_025_PROMPTS = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\bayes_dyn_02_5\configs\prompts_224.jsonl")
-PATH_03_SNAPS = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\results\posterior_snapshots.npz")
-PATH_03_EXACT = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\results\exact_reference.npz")
-PATH_03_VECS = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\results\intervention_vectors.npz")
-PATH_03_ACTUAL = pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\results\actual_interventions.jsonl")
+PATH_025_RAW = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/bayes_dyn_02_5/results/raw_transport.npz'))
+PATH_025_PROMPTS = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/bayes_dyn_02_5/configs/prompts_224.jsonl'))
+PATH_03_SNAPS = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/results/posterior_snapshots.npz'))
+PATH_03_EXACT = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/results/exact_reference.npz'))
+PATH_03_VECS = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/results/intervention_vectors.npz'))
+PATH_03_ACTUAL = pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/results/actual_interventions.jsonl'))
 
 
 def sha256_file(path: pathlib.Path) -> str:

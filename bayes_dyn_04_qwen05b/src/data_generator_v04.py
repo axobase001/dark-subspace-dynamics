@@ -445,11 +445,11 @@ def generate_all_v04_data() -> dict[str, Any]:
     # Check exact body disjointness against old 02.5 (224) and old 03 (192)
     old_bodies: set[str] = set()
     for old_p in (
-        pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\bayes_dyn_02_5\configs\prompts_224.jsonl"),
-        pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\data\cal_fit.jsonl"),
-        pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\data\cal_check.jsonl"),
-        pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\data\confirm_id.jsonl"),
-        pathlib.Path(r"C:\Users\User\.gemini\antigravity\scratch\BAYES_DYN_03\data\confirm_ood.jsonl"),
+        pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/bayes_dyn_02_5/configs/prompts_224.jsonl')),
+        pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/data/cal_fit.jsonl')),
+        pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/data/cal_check.jsonl')),
+        pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/data/confirm_id.jsonl')),
+        pathlib.Path(__import__("os").path.expanduser('~/.gemini/antigravity/scratch/BAYES_DYN_03/data/confirm_ood.jsonl')),
     ):
         if old_p.exists():
             for ln in old_p.read_text(encoding="utf-8").splitlines():
